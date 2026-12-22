@@ -56,7 +56,21 @@ I love building smart, user-centric applications and exploring technologies that
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=dart,js,ts,cpp,python,flutter,react,nodejs,express,firebase,mongodb,postgres,git,github,vscode,figma,postman,docker&theme=dark" />
+### 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=dart,js,ts,cpp,python&theme=dark"/>
+
+### 📱 Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express&theme=dark"/>
+
+### 🗄️ Database & Cloud
+
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,supabase&theme=dark"/>
+
+### ⚙️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker&theme=dark"/>
 
 </div>
 
@@ -68,45 +82,25 @@ I love building smart, user-centric applications and exploring technologies that
 
 ### Profile Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=suwam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=C9D1D9&rank_icon=github" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=suwam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=C9D1D9&rank_icon=github" width="100%" alt="GitHub Profile Statistics"/>
 
 ### Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suwam&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9&langs_count=8" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suwam&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9&langs_count=8" width="100%" alt="Most Used Languages"/>
 
 ### Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=suwam&theme=transparent&hide_border=true&background=0D1117&ring=00D4FF&fire=FF6B6B&currStreakLabel=00D4FF&sideLabels=C9D1D9&dates=8B949E" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=suwam&theme=transparent&hide_border=true&background=0D1117&ring=00D4FF&fire=FF6B6B&currStreakLabel=00D4FF&sideLabels=C9D1D9&dates=8B949E" width="100%" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ---
 
-# 📈 Coding Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suwam&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=Suwam%27s%20Coding%20Activity" width="100%"/>
-
-</div>
-
----
-
-# 🧬 Advanced GitHub Metrics
+# 🧬 GitHub Contribution Dashboard
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/suwam/suwam/main/github-metrics.svg" width="100%" alt="GitHub Metrics Dashboard"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/suwam/suwam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -129,6 +123,7 @@ Employee Attendance Management System
 </a>
 
 </td>
+
 <td width="33%" align="center">
 
 ### 🌐 Aslenix Web
@@ -140,6 +135,7 @@ Web Development & Applications
 </a>
 
 </td>
+
 <td width="33%" align="center">
 
 ### 🎨 Developer Portfolio
@@ -152,6 +148,7 @@ Personal Portfolio Website
 
 </td>
 </tr>
+
 <tr>
 <td width="33%" align="center">
 
@@ -164,6 +161,7 @@ Expense Tracking & Management
 </a>
 
 </td>
+
 <td width="33%" align="center">
 
 ### 📊 Aslenix Finance
@@ -175,6 +173,7 @@ Business Finance Management System
 </a>
 
 </td>
+
 <td width="33%" align="center">
 
 ### ✈️ Itinerary Voyager
@@ -188,6 +187,8 @@ Travel Planning & Itinerary Application
 </td>
 </tr>
 </table>
+
+<br/>
 
 <a href="https://github.com/suwam?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
