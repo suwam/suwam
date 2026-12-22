@@ -121,72 +121,88 @@ I enjoy building smart, user-centric applications and exploring innovative techn
 
 <div align="center">
 
+<table>
+<tr>
+<td align="center" width="33%">
+
 ### 🏢 Aslenix Attendance
 
-Employee attendance management system.
+Employee Attendance Management System
 
 <a href="https://github.com/suwam/aslenix-attendance">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<br/><br/>
+</td>
+
+<td align="center" width="33%">
 
 ### 🌐 Aslenix Web
 
-Web development and application project.
+Web Development & Applications
 
 <a href="https://github.com/suwam/aslenix-web">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<br/><br/>
+</td>
+
+<td align="center" width="33%">
 
 ### 🎨 Developer Portfolio
 
-Personal portfolio showcasing development work.
+Personal Portfolio Website
 
 <a href="https://github.com/suwam/suwam-protfolio">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<br/><br/>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="33%">
 
 ### 💰 Kharcha
 
-Expense tracking and financial management application.
+Expense Tracking & Management
 
 <a href="https://github.com/suwam/Kharcha">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<br/><br/>
+</td>
 
-### 📊 Aslenix Finance System
+<td align="center" width="33%">
 
-Business finance and financial management system.
+### 📊 Aslenix Finance
+
+Business Finance Management System
 
 <a href="https://github.com/ASLENIXNP/finance-system">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<br/><br/>
+</td>
+
+<td align="center" width="33%">
 
 ### ✈️ Itinerary Voyager
 
-Travel planning and itinerary application.
+Travel Planning & Itinerary Application
 
 <a href="https://github.com/suwam/Itenary-Voyager">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-</div>
+</td>
+</tr>
+</table>
 
----
-
-<div align="center">
+<br/>
 
 <a href="https://github.com/suwam?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </div>
