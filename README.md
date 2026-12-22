@@ -329,7 +329,7 @@ Travel planning and itinerary project.
 
 ---
 
-## 🧬 DEVELOPER ANALYTICS
+## 🖥️ SYSTEM INTELLIGENCE
 
 <div align="center">
 
