@@ -358,16 +358,49 @@ Exploring AI, backend development, cloud technologies, and advanced software eng
 
 ---
 
-## 📡 LIVE COMMIT HISTORY
+## 📡 DEVELOPER ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suwam&bg_color=080B12&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPMENT%20COMMIT%20TIMELINE" width="100%"/>
+<table>
+<tr>
+<td align="center" width="50%">
+
+<a href="https://github.com/suwam">
+
+<img src="https://img.icons8.com/fluency/96/github.png" width="65"/>
+
+### GITHUB ACTIVITY
+
+<sub>Contribution Calendar & Profile</sub>
+
+</a>
+
+</td>
+<td align="center" width="50%">
+
+<a href="https://github.com/suwam?tab=repositories">
+
+<img src="https://img.icons8.com/fluency/96/code.png" width="65"/>
+
+### PROJECT HISTORY
+
+<sub>Repositories & Development</sub>
+
+</a>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
+<a href="https://github.com/suwam">
+<img src="https://img.shields.io/badge/VIEW%20GITHUB%20ACTIVITY-00D4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080B12"/>
+</a>
+
 <a href="https://github.com/suwam?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20COMMITS-GITHUB-00D4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080B12"/>
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-7C3AED?style=for-the-badge&labelColor=080B12"/>
 </a>
 
 </div>
