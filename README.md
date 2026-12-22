@@ -25,36 +25,32 @@
 
 ---
 
-<div align="center">
-
-# 👨‍💻 DEVELOPER PROFILE
-
-</div>
+# 👨‍💻 About Me
 
 <table>
 <tr>
 <td width="65%" valign="top">
 
-### Suwam Subedi
+### Hey, I'm Suwam Subedi 👋
 
-🎓 Final-year Computer Engineering Student
+I'm a passionate software developer and final-year Computer Engineering student based in Kathmandu, Nepal.
 
-🛠️ Flutter & JavaScript Developer
+I enjoy building smart, user-centric applications and exploring innovative technologies that solve real-world problems.
 
-🤖 AI Enthusiast
-
-📍 Kathmandu, Nepal
-
-I'm a passionate software developer focused on building smart, user-centric applications using Flutter and JavaScript.
-
-Currently exploring AI-powered travel solutions, backend development, and cloud integrations. I enjoy turning ideas into functional and meaningful products.
+- 🎓 Final-year Computer Engineering Student
+- 📱 Flutter & JavaScript Developer
+- 🤖 AI Enthusiast
+- 🌍 Exploring AI-powered travel solutions
+- ⚙️ Interested in Backend Development & Cloud Integrations
+- 🎨 Passionate about UI/UX and meaningful products
+- 🏎️ Love racing, technology, and creative problem-solving
 
 **My mission:** Build technology that solves real-world problems.
 
 </td>
 <td width="35%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=suwam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=C9D1D9&rank_icon=github" width="100%"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
 
 </td>
 </tr>
@@ -62,15 +58,26 @@ Currently exploring AI-powered travel solutions, backend development, and cloud 
 
 ---
 
-<div align="center">
+# 📊 Developer Analytics Dashboard
 
-# 📊 GITHUB ANALYTICS
+<div align="center">
 
 ### Profile Statistics & Language Distribution
 
-<img src="https://github-readme-stats.vercel.app/api?username=suwam&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=C9D1D9&rank_icon=github" width="49%"/>
+<table>
+<tr>
+<td width="50%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suwam&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=suwam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=C9D1D9&rank_icon=github" width="100%"/>
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suwam&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9&langs_count=8" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 ### Contribution Streak
 
@@ -80,21 +87,9 @@ Currently exploring AI-powered travel solutions, backend development, and cloud 
 
 ---
 
-<div align="center">
-
-# 🌐 3D CONTRIBUTION DASHBOARD
-
-### Visualizing My Coding Journey
-
-<img src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=suwam&style=night-rainbow&animate=true" width="100%" alt="3D GitHub Contribution Calendar"/>
-
-</div>
-
----
+# 📈 Coding Activity
 
 <div align="center">
-
-# 📈 CODING ACTIVITY
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=suwam&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=Suwam's%20Coding%20Activity" width="100%"/>
 
@@ -102,9 +97,19 @@ Currently exploring AI-powered travel solutions, backend development, and cloud 
 
 ---
 
+# 🧬 Advanced GitHub Metrics
+
 <div align="center">
 
-# 🐍 CONTRIBUTION SNAKE
+<img src="https://raw.githubusercontent.com/suwam/suwam/main/metrics.svg" width="100%" alt="GitHub Metrics Dashboard"/>
+
+</div>
+
+---
+
+# 🐍 Contribution Snake
+
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/suwam/suwam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
@@ -112,81 +117,66 @@ Currently exploring AI-powered travel solutions, backend development, and cloud 
 
 ---
 
+# 🚀 Featured Projects
+
 <div align="center">
-
-# 🚀 PROJECT SHOWCASE
-
-### Building Real-World Applications
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### 🏢 Aslenix Attendance
 
 Employee attendance management system.
 
-[![Repository](https://img.shields.io/badge/Explore%20Project-00D4FF?style=flat&logo=github&logoColor=black)](https://github.com/suwam/aslenix-attendance)
+<a href="https://github.com/suwam/aslenix-attendance">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-</td>
-<td width="50%" valign="top">
+<br/><br/>
 
 ### 🌐 Aslenix Web
 
 Web development and application project.
 
-[![Repository](https://img.shields.io/badge/Explore%20Project-00D4FF?style=flat&logo=github&logoColor=black)](https://github.com/suwam/aslenix-web)
+<a href="https://github.com/suwam/aslenix-web">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/><br/>
 
 ### 🎨 Developer Portfolio
 
 Personal portfolio showcasing development work.
 
-[![Repository](https://img.shields.io/badge/Explore%20Project-00D4FF?style=flat&logo=github&logoColor=black)](https://github.com/suwam/suwam-protfolio)
+<a href="https://github.com/suwam/suwam-protfolio">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-</td>
-<td width="50%" valign="top">
+<br/><br/>
 
 ### 💰 Kharcha
 
-Expense tracking and financial management project.
+Expense tracking and financial management application.
 
-[![Repository](https://img.shields.io/badge/Explore%20Project-00D4FF?style=flat&logo=github&logoColor=black)](https://github.com/suwam/Kharcha)
+<a href="https://github.com/suwam/Kharcha">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/><br/>
 
 ### 📊 Aslenix Finance System
 
 Business finance and financial management system.
 
-[![Repository](https://img.shields.io/badge/Explore%20Project-00D4FF?style=flat&logo=github&logoColor=black)](https://github.com/ASLENIXNP/finance-system)
+<a href="https://github.com/ASLENIXNP/finance-system">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-</td>
-<td width="50%" valign="top">
+<br/><br/>
 
 ### ✈️ Itinerary Voyager
 
 Travel planning and itinerary application.
 
-[![Repository](https://img.shields.io/badge/Explore%20Project-00D4FF?style=flat&logo=github&logoColor=black)](https://github.com/suwam/Itenary-Voyager)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/suwam?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<a href="https://github.com/suwam/Itenary-Voyager">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </div>
@@ -195,21 +185,31 @@ Travel planning and itinerary application.
 
 <div align="center">
 
-# 🛠️ TECH STACK
+<a href="https://github.com/suwam?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-### Languages
+</div>
+
+---
+
+# 🛠️ Tech Stack
+
+<div align="center">
+
+### 💻 Languages
 
 <img src="https://skillicons.dev/icons?i=dart,js,cpp,python&theme=dark"/>
 
-### Frameworks & Libraries
+### 🚀 Frameworks & Libraries
 
 <img src="https://skillicons.dev/icons?i=flutter,react,nodejs&theme=dark"/>
 
-### Database & Cloud
+### 🗄️ Database & Cloud
 
 <img src="https://skillicons.dev/icons?i=firebase,mongodb&theme=dark"/>
 
-### Tools & Platforms
+### ⚙️ Development Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark"/>
 
@@ -217,12 +217,12 @@ Travel planning and itinerary application.
 
 ---
 
+# 🎯 Developer Focus
+
 <div align="center">
 
-# 🎯 DEVELOPER FOCUS
-
 | Area | Focus |
-|:---|:---|
+|---|---|
 | 📱 App Development | Flutter |
 | 🌐 Web Development | JavaScript & React |
 | 🤖 Artificial Intelligence | AI-powered Applications |
@@ -234,19 +234,22 @@ Travel planning and itinerary application.
 
 ---
 
-<div align="center">
+# 🤝 Connect With Me
 
-# 🤝 CONNECT WITH ME
+<div align="center">
 
 <a href="https://github.com/suwam">
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
+
 <a href="https://www.linkedin.com/in/suwam-subedi-40024a358">
 <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF"/>
 </a>
+
 <a href="mailto:suwamsubedi30@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=FF6B6B"/>
 </a>
+
 <a href="mailto:suwam159@gmail.com">
 <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D4FF"/>
 </a>
